@@ -1,0 +1,1 @@
+Manual for playing the game.
