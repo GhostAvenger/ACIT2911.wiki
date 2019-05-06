@@ -1,2 +1,1 @@
-* Main Index
-    *
+1. [Home Page](https://github.com/GhostAvenger/ACIT2911/wiki)
