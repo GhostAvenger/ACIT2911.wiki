@@ -1,0 +1,1 @@
+This is for leaving notes for future developers to keep in mind when creating new contents
